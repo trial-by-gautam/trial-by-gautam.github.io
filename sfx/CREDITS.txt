@@ -1,10 +1,19 @@
 All sounds here are CC0 (public domain): https://creativecommons.org/publicdomain/zero/1.0/
+Mono 44.1 kHz WAV, trimmed and levelled from the original files.
 
-Kenney, "Interface Sounds" 1.0 (kenney.nl, via opengameart.org/content/interface-sounds), converted to mono WAV:
-  click   click_001      pin     drop_002       land    bong_001
-  good    confirmation_001   great  confirmation_002   unlock  confirmation_004
-  miss    error_004      error   error_006      hint    question_001
-  tick    tick_001       join    pluck_001      start   open_002
+Kenney, "Interface Sounds" (kenney.nl, via opengameart.org/content/interface-sounds):
+  good    confirmation_003   great   confirmation_002   hint    question_003
+  miss    error_004          error   error_003          join    pluck_002
+  start   open_002           pin     select_001         land    toggle_004, lower
 
-applause.mp3: 3.2 s from "Applause in a large hall or church"
+Kenney, "Casino Audio" (opengameart.org/content/54-casino-sound-effects-cards-dice-chips):
+  tick    chips-stack-2
+
+Kenney, UI sound effects (opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks):
+  click   click3
+
+"100 CC0 SFX" (opengameart.org/content/100-cc0-sfx):
+  unlock  glass_02, three times, each higher
+
+applause: 3.2 s from "Applause in a large hall or church"
 (opengameart.org/content/applause-in-a-large-hall-or-church), with fades.
